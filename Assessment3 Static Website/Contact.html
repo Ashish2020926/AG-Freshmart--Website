@@ -1,0 +1,179 @@
+<!--
+Ashish Giri
+Student ID: 20034365
+Contact page - form to contact us
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact AG Freshmart">
+    <title>Contact - AG Freshmart</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+    
+    <header>
+        <nav role="navigation" aria-label="Main navigation">
+            <div class="logo">
+                <span class="logo-icon">🛒</span> AG Freshmart
+            </div>
+            
+            <button class="mobile-btn" onclick="toggleMenu()" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="Index.html">Home</a></li>
+                <li><a href="Categories.html">Categories</a></li>
+                <li><a href="Products.html">Products</a></li>
+                <li><a href="Gallery.html">Gallery</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Contact.html" class="active" aria-current="page">Contact</a></li>
+            </ul>
+            
+            <div class="cart" onclick="viewCart()" role="button" tabindex="0" aria-label="View cart">
+                🛒
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+        <div class="page-header">
+            <h1>Get In Touch</h1>
+            <p>We'd love to hear from you!</p>
+        </div>
+
+        <div class="container">
+            <!-- Contact information cards -->
+            <div class="contact-info">
+                <div class="info-card">
+                    <div class="icon" aria-hidden="true">📧</div>
+                    <h3>Email Us</h3>
+                    <p>support@agfreshmart.com</p>
+                    <p>help@agfreshmart.com</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="icon" aria-hidden="true">📞</div>
+                    <h3>Call Us</h3>
+                    <p>Phone: 0480632265</p>
+                    <p>Monday-Saturday: 8 AM - 9 PM</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="icon" aria-hidden="true">📍</div>
+                    <h3>Visit Us</h3>
+                    <p>36 Leicester Avenue, Strathfield</p>
+                    <p>Sydney, NSW 2135</p>
+                </div>
+            </div>
+
+            <!-- Contact form -->
+            <div class="form-container" style="margin: 40px auto;">
+                <h2 style="text-align: center; margin-bottom: 25px;">Send Us a Message</h2>
+                <form onsubmit="submitForm(event)">
+                    <!-- Name field -->
+                    <div class="form-group">
+                        <label for="name">Your Name:</label>
+                        <input type="text" 
+                               id="name" 
+                               name="name" 
+                               required 
+                               placeholder="Enter your full name"
+                               aria-required="true">
+                    </div>
+
+                    <!-- Email field -->
+                    <div class="form-group">
+                        <label for="email">Email Address:</label>
+                        <input type="email" 
+                               id="email" 
+                               name="email" 
+                               required 
+                               placeholder="your.email@example.com"
+                               aria-required="true">
+                    </div>
+
+                    <!-- Phone field -->
+                    <div class="form-group">
+                        <label for="phone">Phone Number:</label>
+                        <input type="tel" 
+                               id="phone" 
+                               name="phone" 
+                               placeholder="(000) 123-4567">
+                    </div>
+
+                    <!-- Subject dropdown -->
+                    <div class="form-group">
+                        <label for="subject">Subject:</label>
+                        <select id="subject" name="subject" required aria-required="true">
+                            <option value="">Choose a subject</option>
+                            <option value="general">General Question</option>
+                            <option value="order">Order Problem</option>
+                            <option value="feedback">Give Feedback</option>
+                            <option value="business">Business Inquiry</option>
+                        </select>
+                    </div>
+
+                    <!-- Message field -->
+                    <div class="form-group">
+                        <label for="message">Your Message:</label>
+                        <textarea id="message" 
+                                  name="message" 
+                                  required 
+                                  placeholder="Type your message here..."
+                                  aria-required="true"></textarea>
+                    </div>
+
+                    <!-- Submit button -->
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>AG Freshmart</h3>
+                <p>Your trusted online grocery store since 2025. Fresh, organic, and affordable!</p>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="Index.html">Home</a></li>
+                    <li><a href="Categories.html">Categories</a></li>
+                    <li><a href="Products.html">Products</a></li>
+                    <li><a href="Gallery.html">Gallery</a></li>
+                    <li><a href="About.html">About</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p>Email: support@agfreshmart.com</p>
+                <p>Phone: 0480632265</p>
+                <div class="social">
+                    <a href="#" aria-label="Facebook">📘</a>
+                    <a href="#" aria-label="Twitter">🐦</a>
+                    <a href="#" aria-label="Instagram">📷</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2025 AG Freshmart. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

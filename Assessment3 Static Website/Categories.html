@@ -1,0 +1,143 @@
+<!--
+Ashish Giri
+Student ID: 20034365
+Categories page - browse by product category
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse grocery categories at AG Freshmart">
+    <title>Categories - AG Freshmart</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+    
+    <header>
+        <nav role="navigation" aria-label="Main navigation">
+            <div class="logo">
+                <span class="logo-icon">🛒</span> AG Freshmart
+            </div>
+            
+            <button class="mobile-btn" onclick="toggleMenu()" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="Index.html">Home</a></li>
+                <li><a href="Categories.html" class="active" aria-current="page">Categories</a></li>
+                <li><a href="Products.html">Products</a></li>
+                <li><a href="Gallery.html">Gallery</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+            
+            <div class="cart" onclick="viewCart()" role="button" tabindex="0" aria-label="View cart">
+                🛒
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+        <div class="page-header">
+            <h1>Shop by Category</h1>
+            <p>Find what you need from our organized categories</p>
+        </div>
+
+        <div class="container">
+            <div class="grid" style="padding: 40px 20px;">
+                <!-- Fruits category -->
+                <div class="card">
+                    <div class="icon" aria-hidden="true">🍎</div>
+                    <h3>Fresh Fruits</h3>
+                    <p>Seasonal fruits and organic options</p>
+                    <a href="Products.html?cat=fruits" class="btn-green" style="display: inline-block; margin-top: 10px; padding: 8px 20px; font-size: 0.9rem;">Browse Fruits</a>
+                </div>
+
+                <!-- Vegetables category -->
+                <div class="card">
+                    <div class="icon" aria-hidden="true">🥕</div>
+                    <h3>Fresh Vegetables</h3>
+                    <p>Farm fresh veggies daily delivery</p>
+                    <a href="Products.html?cat=vegetables" class="btn-green" style="display: inline-block; margin-top: 10px; padding: 8px 20px; font-size: 0.9rem;">Browse Vegetables</a>
+                </div>
+
+                <!-- Dairy category -->
+                <div class="card">
+                    <div class="icon" aria-hidden="true">🥛</div>
+                    <h3>Dairy Items</h3>
+                    <p>Milk, cheese, yogurt and more</p>
+                    <a href="Products.html?cat=dairy" class="btn-green" style="display: inline-block; margin-top: 10px; padding: 8px 20px; font-size: 0.9rem;">Browse Dairy</a>
+                </div>
+
+                <!-- Bakery category -->
+                <div class="card">
+                    <div class="icon" aria-hidden="true">🍞</div>
+                    <h3>Bakery Fresh</h3>
+                    <p>Freshly baked breads and pastries</p>
+                    <a href="Products.html?cat=bakery" class="btn-green" style="display: inline-block; margin-top: 10px; padding: 8px 20px; font-size: 0.9rem;">Browse Bakery</a>
+                </div>
+
+                <!-- Meat category -->
+                <div class="card">
+                    <div class="icon" aria-hidden="true">🥩</div>
+                    <h3>Meat & Seafood</h3>
+                    <p>Premium quality meat and fish</p>
+                    <a href="Products.html?cat=meat" class="btn-green" style="display: inline-block; margin-top: 10px; padding: 8px 20px; font-size: 0.9rem;">Browse Meat</a>
+                </div>
+
+                <!-- Pantry category -->
+                <div class="card">
+                    <div class="icon" aria-hidden="true">🥫</div>
+                    <h3>Pantry Essentials</h3>
+                    <p>Kitchen staples and dry goods</p>
+                    <a href="Products.html?cat=pantry" class="btn-green" style="display: inline-block; margin-top: 10px; padding: 8px 20px; font-size: 0.9rem;">Browse Pantry</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>AG Freshmart</h3>
+                <p>Your trusted online grocery store since 2025. Fresh, organic, and affordable!</p>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="Index.html">Home</a></li>
+                    <li><a href="Categories.html">Categories</a></li>
+                    <li><a href="Products.html">Products</a></li>
+                    <li><a href="Gallery.html">Gallery</a></li>
+                    <li><a href="About.html">About</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p>Email: support@agfreshmart.com</p>
+                <p>Phone: 0480632265</p>
+                <div class="social">
+                    <a href="#" aria-label="Facebook">📘</a>
+                    <a href="#" aria-label="Twitter">🐦</a>
+                    <a href="#" aria-label="Instagram">📷</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2025 AG Freshmart. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

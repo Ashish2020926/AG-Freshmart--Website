@@ -1,0 +1,182 @@
+<!--
+Ashish Giri
+Student ID: 20034365
+Gallery page - shows photos of our products
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View our fresh products gallery">
+    <title>Gallery - AG Freshmart</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Skip link for accessibility -->
+    <a href="#main" class="skip-link">Skip to main content</a>
+    
+    <!-- Header with navigation -->
+    <header>
+        <nav role="navigation" aria-label="Main navigation">
+            <div class="logo">
+                <span class="logo-icon">🛒</span> AG Freshmart
+            </div>
+            
+            <button class="mobile-btn" onclick="toggleMenu()" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="Index.html">Home</a></li>
+                <li><a href="Categories.html">Categories</a></li>
+                <li><a href="Products.html">Products</a></li>
+                <li><a href="Gallery.html" class="active" aria-current="page">Gallery</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+            
+            <div class="cart" onclick="viewCart()" role="button" tabindex="0" aria-label="View cart">
+                🛒
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main content -->
+    <main id="main">
+        <!-- Page title -->
+        <div class="page-header">
+            <h1>Our Fresh Products Gallery</h1>
+        </div>
+
+        <div class="container">
+            <!-- Gallery grid - displays photos in a grid -->
+            <div class="gallery-grid">
+                <!-- Each gallery item is clickable -->
+                <div class="gallery-item" onclick="openImage('img1')" tabindex="0">
+                    <img src="Images/Apple.jpg" 
+                         alt="Fresh red apples in basket" 
+                         loading="lazy">
+                    <div class="overlay">
+                        <p>Fresh Apples</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openImage('img2')" tabindex="0">
+                    <img src="Images/Vegetables.jpg" 
+                         alt="Fresh vegetables including carrots and tomatoes" 
+                         loading="lazy">
+                    <div class="overlay">
+                        <p>Fresh Vegetables</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openImage('img3')" tabindex="0">
+                    <img src="Images/Dairy Products.jpg" 
+                         alt="Dairy products - milk and cheese" 
+                         loading="lazy">
+                    <div class="overlay">
+                        <p>Dairy Products</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openImage('img4')" tabindex="0">
+                    <img src="Images/Bakery.jpg" 
+                         alt="Fresh baked bread" 
+                         loading="lazy">
+                    <div class="overlay">
+                        <p>Fresh Bakery</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openImage('img5')" tabindex="0">
+                    <img src="Images/Tropical Fruits.jpg" 
+                         alt="Tropical fruits - oranges and bananas" 
+                         loading="lazy">
+                    <div class="overlay">
+                        <p>Tropical Fruits</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openImage('img6')" tabindex="0">
+                    <img src="Images/Organic Product.jpg" 
+                         alt="Organic Products" 
+                         loading="lazy">
+                    <div class="overlay">
+                        <p>Organic Product</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openImage('img7')" tabindex="0">
+                    <img src="Images/Meat and Seafood.jpg" 
+                         alt="Meat and Seafood items available" 
+                         loading="lazy">
+                    <div class="overlay">
+                        <p>Meat and Seafood</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openImage('img8')" tabindex="0">
+                    <img src="Images/Pantry Essentials.jpg" 
+                         alt="Kitchen utensils" 
+                         loading="lazy">
+                    <div class="overlay">
+                        <p>Pantry Essentials</p>
+                    </div>
+            </div>
+        </div>
+
+        <!-- Modal for enlarged image - hidden by default -->
+        <div id="imageModal" class="modal" onclick="closeImage()">
+            <!-- Close button -->
+            <span class="close" onclick="closeImage()">&times;</span>
+            <!-- Large image -->
+            <img class="modal-img" id="modalImage" alt="Enlarged product image">
+            <!-- Image caption -->
+            <div class="caption" id="caption"></div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>AG Freshmart</h3>
+                <p>Your trusted online grocery store since 2025. Fresh, organic, and affordable!</p>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="Index.html">Home</a></li>
+                    <li><a href="Categories.html">Categories</a></li>
+                    <li><a href="Products.html">Products</a></li>
+                    <li><a href="Gallery.html">Gallery</a></li>
+                    <li><a href="About.html">About</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p>Email: support@agfreshmart.com</p>
+                <p>Phone: 0480632265</p>
+                <div class="social">
+                    <a href="#" aria-label="Facebook">📘</a>
+                    <a href="#" aria-label="Twitter">🐦</a>
+                    <a href="#" aria-label="Instagram">📷</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2025 AG Freshmart. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
